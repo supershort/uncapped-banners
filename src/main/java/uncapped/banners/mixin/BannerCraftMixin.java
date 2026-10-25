@@ -17,7 +17,7 @@ public class BannerCraftMixin {
     }
 
     @ModifyConstant(
-            method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;)Lnet/minecraft/world/item/ItemStack;",
+            method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;",
             constant = @Constant(intValue = 6)
     )
     private int maxLayersAssemble(int original) {
